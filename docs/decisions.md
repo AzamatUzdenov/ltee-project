@@ -19,8 +19,8 @@
   18:54:27–18:54:55; only the new temporary Colima VM was removed, restoring
   11 GiB locally. [PR #10](https://github.com/AzamatUzdenov/ltee-project/pull/10)
   compares every container VCF record with native results; both clean Linux
-  checks passed (25, 775, 10). Commit `df10851` is dated 18:53:47; it entered
-  main at 19:02:22. These are different events, not backdated work.
+  checks passed (25, 775, 10). Commit `df10851` was created at 18:53:47 and
+  merged into main at 19:02:22.
 - 2026-11-25. Slurm 325840 started at 19:01:46 Asia/Dubai; its clean-clone stage
   began at 19:01:52. Reproduction passed. Its exact command start was not logged separately from installation. GNU time: 3m11.24s, maximum RSS 408,216 KiB, exit 0. Citation validation and
   clean tracked state passed. Initial scheduling attempts exposed a missing

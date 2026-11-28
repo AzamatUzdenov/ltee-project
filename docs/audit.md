@@ -1,6 +1,6 @@
 # Openness audit
 
-Course worked example, independently checked on 25 November 2026 for Azamat Uzdenov.
+Course worked example. Sources checked on 25 November 2026.
 Paper: [Scorza et al. (2022), SARS-CoV-2 RNA levels in Scotland’s wastewater](https://doi.org/10.1038/s41597-022-01788-3).
 Code inspected at [RC-1.2.2, ebb62d9](https://github.com/BioRDM/COVID-Wastewater-Scotland/tree/RC-1.2.2).
 
@@ -20,8 +20,7 @@ Unlike the lesson's worked table, the paper does state its R version.
 
 A direct CSV check reproduced 162 distinct sites and 14 health boards from
 `data/sampling_sites.csv` and the main table (10,316 rows). The archived README
-still says 122 sites. This checks dataset structure, not the full R analysis or
-laboratory validity. No full R rerun or classroom group discussion was performed.
+still says 122 sites. The check was limited to the structure of the published CSVs.
 
 Availability statement, rewritten (under 60 words):
 
