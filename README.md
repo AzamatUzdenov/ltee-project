@@ -1,6 +1,6 @@
 # LTEE variant calling
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24536932.svg)](https://doi.org/10.5281/zenodo.24536932)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24536932.svg)](https://doi.org/10.5281/zenodo.24536932) · [Sandbox DOI 10.5072/zenodo.651455](https://sandbox.zenodo.org/records/651455)
 
 Mutations in three *E. coli* LTEE clones (Ara-3, 5,000–50,000 generations).
 We compare variant counts and their sensitivity to minimum read depth.
